@@ -1,5 +1,5 @@
 
-STEP ONE
+Optimisation 
 -----------
 - Nelder-Mead (10 random-restarts*iterations = computational cost)
 - Enumerate entire landscape
@@ -7,14 +7,14 @@ STEP ONE
 - BFGS
 
 
-STEP TWO
---------
+Infrastructure
+----------------
 - Provision experimentation workload
 - Build singularity container
 - Integrate Mflow Into experiments
 
 
-STEP THREE
+Analysis
 -------------
 - Compare across different trial states
     - Local min *10 different random starts*
@@ -27,8 +27,8 @@ STEP THREE
     - Build a LandScape Class
 
 
-READING
---------
+Literature
+----------
 - Look @ the other papers:
     - MAXCUT QAOA Paper
     - @Charles to send
