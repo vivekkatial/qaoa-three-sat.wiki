@@ -40,8 +40,11 @@ Instance -> Classical Opt -> QAOA
 - How many random restarts should I do?
 - Assume grad desc
 - WATCH https://www.youtube.com/watch?v=g3ufzAfTUvQ&ab_channel=SimonsInstitute
-- Investigate the work of Catherine McGeoch  (possible examiner)
-- https://www.cs.amherst.edu/~ccmcgeoch/cf14-mcgeoch.pdf
+- Investigate the work of Catherine McGeoch  (possible examiner - **read these papers:**)
+    - https://www.cs.amherst.edu/~ccmcgeoch/cf14-mcgeoch.pdf
+    - https://arxiv.org/pdf/1701.04579.pdf 
+    - https://arxiv.org/pdf/1508.05087.pdf 
+
 
 Check on Real Quantum Computer
 ---------------------------------
