@@ -41,6 +41,7 @@ Instance -> Classical Opt -> QAOA
 - Assume grad desc
 - WATCH https://www.youtube.com/watch?v=g3ufzAfTUvQ&ab_channel=SimonsInstitute
 - Investigate the work of Catherine McGeoch  (possible examiner)
+- https://www.cs.amherst.edu/~ccmcgeoch/cf14-mcgeoch.pdf
 
 Check on Real Quantum Computer
 ---------------------------------
