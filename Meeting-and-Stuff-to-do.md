@@ -50,3 +50,23 @@ Check on Real Quantum Computer
 ---------------------------------
 - Look at different algorithms as n_rounds
 - Different problem instances require more or less rounds??
+
+
+Matilda
+- energy
+- p_success
+- large n iterations in a plateau that didn't go anywhere
+- ROI for Plateau -- how?
+- label intsance based on NM performance
+
+- prefer many restarts vs prefer long time to converge
+- high tolerance vs lower tolerance
+- instance charastertics for heaps of restarts 
+- allow upto N restarts 
+    - max iter = budget/10
+    - prioritise convergence and just count restarts
+
+0. Quantum Approximate Optimization Algorithm: Performance, Mechanism, and Implementation on Near-Term Devices https://arxiv.org/pdf/1812.01041.pdf
+1. Barren plateaus in quantum neural network training landscapes (QML)
+2. Noise-Induced Barren Plateaus in Variational Quantum Algorithms (Noise real-QC)
+
