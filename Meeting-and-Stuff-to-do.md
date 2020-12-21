@@ -70,3 +70,9 @@ Matilda
 1. Barren plateaus in quantum neural network training landscapes (QML)
 2. Noise-Induced Barren Plateaus in Variational Quantum Algorithms (Noise real-QC)
 
+- Normalise with respect to instance (energy - scale with respect to global)
+- Conduct a grid search to find the global optimum for the grid
+- Extra effort to find the optimal value of $\alpha$ and $\beta$
+- Then we should see whether true minimum is far 
+     - Does working on the optimisation actually pay off?
+
